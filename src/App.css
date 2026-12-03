@@ -660,3 +660,193 @@
     height: 150px;
   }
 }
+
+/* Featured Games Section */
+
+.featured-games {
+  background-color: #08090d;
+  color: white;
+  padding: 50px 32px;
+}
+
+.featured-games h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.section-description {
+  text-align: center;
+  color: #aaaaaa;
+  margin-bottom: 30px;
+}
+
+.games-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.game-card {
+  background-color: #171a21;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+}
+
+.game-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.game-info {
+  padding: 15px;
+}
+
+.game-info span {
+  color: #8bdc35;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.game-info h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.game-info p {
+  color: #aaaaaa;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Featured Games Responsive Design */
+
+@media (max-width: 768px) {
+  .games-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-games {
+    padding: 35px 15px;
+  }
+
+  .games-container {
+    grid-template-columns: 1fr;
+  }
+
+  .game-card img {
+    height: 180px;
+  }
+}
+
+
+/* Sign Up Page */
+
+.signup-page {
+  min-height: 100vh;
+  background-color: #08090d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  box-sizing: border-box;
+}
+
+.signup-container {
+  width: 100%;
+  max-width: 430px;
+  background-color: #171a21;
+  padding: 35px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  color: white;
+  text-align: center;
+}
+
+.signup-container h1 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.signup-container h1 span {
+  color: #8bdc35;
+}
+
+.signup-container h2 {
+  margin-bottom: 8px;
+}
+
+.signup-container > p {
+  color: #aaaaaa;
+  margin-bottom: 25px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-form input:not([type="checkbox"]) {
+  padding: 13px;
+  border: 1px solid #333842;
+  border-radius: 5px;
+  background-color: #0c0e13;
+  color: white;
+  outline: none;
+}
+
+.signup-form input:focus {
+  border-color: #8bdc35;
+}
+
+.signup-form .terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aaaaaa;
+  font-size: 13px;
+  text-align: left;
+}
+
+.signup-form button {
+  padding: 13px;
+  background-color: #8bdc35;
+  color: #08090d;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.signup-form button:hover {
+  background-color: #75bd29;
+}
+
+.signup-container .login-link {
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #8bdc35;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 25px 20px;
+  }
+}
